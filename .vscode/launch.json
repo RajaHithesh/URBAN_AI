@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch UrbanAI",
+            "type": "java",
+            "name": "Launch with classpath",
+            "request": "launch",
+            "mainClass": "Main",
+            "args": "",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build UrbanAI Project"
+        }
+    ]
+}

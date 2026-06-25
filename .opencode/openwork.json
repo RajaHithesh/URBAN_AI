@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "UrbanAI",
+    "createdAt": 1782314924130,
+    "preset": "starter"
+  },
+  "authorizedRoots": [
+    "D:\\UrbanAI"
+  ],
+  "reload": null
+}
